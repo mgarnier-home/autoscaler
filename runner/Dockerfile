@@ -1,6 +1,6 @@
 # Define base images as build arguments (allow customization in CI/CD pipelines)
 ARG GO_BUILD_VERSION="docker.io/golang:bookworm"
-ARG ACTIONS_IMAGE="ghcr.io/actions/actions-runner:2.337.0"
+ARG ACTIONS_IMAGE="ghcr.io/actions/actions-runner:2.338.2"
 
 # ---- Build Stage ----
 FROM ${GO_BUILD_VERSION} AS builder
